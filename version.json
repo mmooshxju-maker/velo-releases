@@ -1,28 +1,28 @@
 {
   "android": {
-    "version_code": 33,
-    "version_name": "3.1.0",
-    "title": "نسخه ۳.۱ · آپدیت خودکار درون‌برنامه‌ای",
+    "version_code": 34,
+    "version_name": "3.2.0",
+    "title": "نسخه ۳.۲ · بازگشت نوار حجم موج‌دار سرورها",
     "notes": [
-      "اضافه شدن سیستم آپدیت خودکار مستقیم داخل برنامه با بررسی امضای امنیتی SHA-256",
-      "رفع کامل باگ ذخیره نشدن حالت کرکره اشتراک‌ها در بخش سرورها",
-      "بازطراحی مدرن و خوانای بخش سرورها و بهبود مسیریابی هوشمند ایران"
+      "بازگرداندن نوار نمایش حجم موج‌دار و متحرک داخل کارت اشتراک‌ها در بخش سرورها",
+      "حفظ کامل طراحی یکدست، ذخیره دائمی وضعیت کرکره اشتراک‌ها و رفع باگ‌های اتصال"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.1.0/Velo-Android.apk",
-    "sha256": "477d3f1139e5677420fcc8a3b07fd1b3bd4dbdfd01bd563610b32c65f48dcc5b",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.2.0/Velo-Android.apk",
+    "sha256": "41d2513eb37abd1d9ce050f21dda43c087a5ee1a9013e9acba0b9d22c7bfbfbd",
     "size_bytes": 19047625
   },
   "windows": {
-    "version": "9.2.0",
-    "version_num": 902,
-    "title": "نسخه ۹.۲ · آپدیت خودکار درون‌برنامه‌ای",
+    "version": "9.3.0",
+    "version_num": 903,
+    "title": "نسخه ۹.۳ · رفع قطعی اینترنت، آیکون اختصاصی و ایموجی‌ها",
     "notes": [
-      "اضافه شدن سیستم آپدیت خودکار مستقیم داخل برنامه با بررسی امضای امنیتی SHA-256",
-      "جایگزینی خودکار فایل اجرایی و راه‌اندازی مجدد بدون از دست رفتن سرورها",
-      "هماهنگی کامل ظاهری و عملکردی با نسخه جدید اندروید"
+      "رفع کامل باگ قطعی اینترنت پس از اتصال (اضافه شدن DNS داخلی ضد مسمومیت 10.10.34.x و رفع قطع زودهنگام اتصالات)",
+      "جاسازی آیکون رسمی Velo داخل فایل اجرایی ویندوز و نوار وظیفه (حذف کره زمین سفید)",
+      "نمایش کامل و شفاف پرچم کشورها و ایموجی‌ها در نام کانفیگ‌ها",
+      "ذخیره دائمی وضعیت کرکره اشتراک‌ها و جلوگیری از اتصال مجدد بی‌مورد"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.1.0/Velo.exe",
-    "sha256": "1ec25afc431f89940f3fc54c659a8271cb207104e75ecab01f44cf569c75ca21",
-    "size_bytes": 6213120
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.2.0/Velo.exe",
+    "sha256": "288e4d0d1bea66c00796894f63734c3063ff6fcde5565aa9bc2b534047d048e6",
+    "size_bytes": 6266368
   }
 }
