@@ -1,28 +1,28 @@
 {
   "android": {
-    "version_code": 34,
-    "version_name": "3.2.0",
-    "title": "نسخه ۳.۲ · بازگشت نوار حجم موج‌دار سرورها",
+    "version_code": 35,
+    "version_name": "3.3.0",
+    "title": "نسخه ۳.۳ · پنجره آپدیت فضایی و بررسی زنده",
     "notes": [
-      "بازگرداندن نوار نمایش حجم موج‌دار و متحرک داخل کارت اشتراک‌ها در بخش سرورها",
-      "حفظ کامل طراحی یکدست، ذخیره دائمی وضعیت کرکره اشتراک‌ها و رفع باگ‌های اتصال"
+      "طراحی جدید پنجره آپدیت وسط صفحه با بنر مات فضایی و سفینه در مدار به رنگ سبز Velo",
+      "بررسی خودکار و دوره‌ای بروزرسانی حتی زمانی که برنامه باز است",
+      "رفع باگ احتمالی هنگ هنگام لغو مجوز VPN (انتقال به پس‌زمینه)"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.2.0/Velo-Android.apk",
-    "sha256": "41d2513eb37abd1d9ce050f21dda43c087a5ee1a9013e9acba0b9d22c7bfbfbd",
-    "size_bytes": 19047625
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.3.0/Velo-Android.apk",
+    "sha256": "ec4da8a61798373e19c26172a33545975201ee4a9b25fcb6e74d1880d559219e",
+    "size_bytes": 19051721
   },
   "windows": {
-    "version": "9.3.0",
-    "version_num": 903,
-    "title": "نسخه ۹.۳ · رفع قطعی اینترنت، آیکون اختصاصی و ایموجی‌ها",
+    "version": "9.4.0",
+    "version_num": 904,
+    "title": "نسخه ۹.۴ · پنجره آپدیت فضایی و بررسی زنده",
     "notes": [
-      "رفع کامل باگ قطعی اینترنت پس از اتصال (اضافه شدن DNS داخلی ضد مسمومیت 10.10.34.x و رفع قطع زودهنگام اتصالات)",
-      "جاسازی آیکون رسمی Velo داخل فایل اجرایی ویندوز و نوار وظیفه (حذف کره زمین سفید)",
-      "نمایش کامل و شفاف پرچم کشورها و ایموجی‌ها در نام کانفیگ‌ها",
-      "ذخیره دائمی وضعیت کرکره اشتراک‌ها و جلوگیری از اتصال مجدد بی‌مورد"
+      "طراحی جدید پنجره آپدیت وسط صفحه با بنر مات فضایی و سفینه در مدار به رنگ سبز Velo",
+      "بررسی خودکار و دوره‌ای بروزرسانی حتی زمانی که برنامه باز است",
+      "استفاده دقیق از پورت پروکسی فعال (activeHTTP) هنگام دانلود آپدیت درون تونل"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.2.0/Velo.exe",
-    "sha256": "4a509cc3d4587524616eb045f017cc21ac7c917e8a9b344627c6c135990633fd",
-    "size_bytes": 6266368
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.3.0/Velo.exe",
+    "sha256": "53f831fbb70157a4536911dc65e772844bb7793ea6f88bac8fb6fbd04a18c0ab",
+    "size_bytes": 6273024
   }
 }
