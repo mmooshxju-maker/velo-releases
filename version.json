@@ -1,0 +1,28 @@
+{
+  "android": {
+    "version_code": 33,
+    "version_name": "3.1.0",
+    "title": "نسخه ۳.۱ · آپدیت خودکار درون‌برنامه‌ای",
+    "notes": [
+      "اضافه شدن سیستم آپدیت خودکار مستقیم داخل برنامه با بررسی امضای امنیتی SHA-256",
+      "رفع کامل باگ ذخیره نشدن حالت کرکره اشتراک‌ها در بخش سرورها",
+      "بازطراحی مدرن و خوانای بخش سرورها و بهبود مسیریابی هوشمند ایران"
+    ],
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.1.0/Velo-Android.apk",
+    "sha256": "477d3f1139e5677420fcc8a3b07fd1b3bd4dbdfd01bd563610b32c65f48dcc5b",
+    "size_bytes": 19047625
+  },
+  "windows": {
+    "version": "9.2.0",
+    "version_num": 902,
+    "title": "نسخه ۹.۲ · آپدیت خودکار درون‌برنامه‌ای",
+    "notes": [
+      "اضافه شدن سیستم آپدیت خودکار مستقیم داخل برنامه با بررسی امضای امنیتی SHA-256",
+      "جایگزینی خودکار فایل اجرایی و راه‌اندازی مجدد بدون از دست رفتن سرورها",
+      "هماهنگی کامل ظاهری و عملکردی با نسخه جدید اندروید"
+    ],
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.1.0/Velo.exe",
+    "sha256": "1ec25afc431f89940f3fc54c659a8271cb207104e75ecab01f44cf569c75ca21",
+    "size_bytes": 6213120
+  }
+}
