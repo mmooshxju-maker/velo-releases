@@ -1,28 +1,28 @@
 {
   "android": {
-    "version_code": 37,
-    "version_name": "3.5.0",
-    "title": "نسخه ۳.۵ · خلوت‌تر و مینیمال‌تر شدن بخش سرورها",
+    "version_code": 38,
+    "version_name": "3.6.0",
+    "title": "نسخه ۳.۶ · حفظ منتخب‌ها و صفحه سرور خلوت‌تر",
     "notes": [
-      "حذف دایره پرچم اضافه از کنار ردیف سرورها برای فضای بازتر و مینیمال‌تر",
-      "افزایش فاصله و خوانایی بین نام سرور، پروتکل و پینگ",
-      "تنظیم نور دکمه «افزودن» به رنگ سبز مات و خوانا"
+      "حذف نوار جستجو برای خلوت‌تر و مینیمال‌تر شدن بخش سرورها",
+      "رفع باگ پاک شدن سرورهای منتخب ★ پس از بروزرسانی اشتراک (شناسایی با اثر انگشت پایدار سرور)",
+      "روان‌تر و واضح‌تر شدن انیمیشن اسکن پینگ روی ردیف سرورها"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.5.0/Velo-Android.apk",
-    "sha256": "d8e1339098f986d7cb284899a461c7af38a7677e2cab97cf39fc35568a5f16c2",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.6.0/Velo-Android.apk",
+    "sha256": "790c46c560e5fbb4d20c964e48f8401a7840358002a583322d5e7b79103a66e4",
     "size_bytes": 19055817
   },
   "windows": {
-    "version": "9.7.0",
-    "version_num": 907,
-    "title": "نسخه ۹.۷ · خلوت‌تر و مینیمال‌تر شدن بخش سرورها",
+    "version": "9.8.0",
+    "version_num": 908,
+    "title": "نسخه ۹.۸ · حفظ منتخب‌ها و انیمیشن اسکن پینگ",
     "notes": [
-      "حذف دایره پرچم اضافه از کنار ردیف سرورها برای فضای بازتر و مینیمال‌تر",
-      "افزایش فاصله و خوانایی بین نام سرور، پروتکل و پینگ",
-      "تنظیم نور دکمه «افزودن» به رنگ سبز مات و خوانا"
+      "حذف نوار جستجو برای خلوت‌تر و مینیمال‌تر شدن بخش سرورها",
+      "رفع باگ دیده نشدن انیمیشن اسکن پینگ روی سرورها در ویندوز",
+      "رفع باگ پاک شدن سرورهای منتخب ★ پس از بروزرسانی اشتراک (شناسایی با اثر انگشت پایدار سرور)"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.5.0/Velo.exe",
-    "sha256": "bfdd246597324d66c71f4de886304383f82462cc4ee21fa2be6796cb49a253b0",
-    "size_bytes": 6290944
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.6.0/Velo.exe",
+    "sha256": "a7a85e6506750b889d977ce58bedac282fb9e7d12060da301787873aa4a02125",
+    "size_bytes": 6290432
   }
 }
