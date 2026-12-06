@@ -13,16 +13,16 @@
     "size_bytes": 19055817
   },
   "windows": {
-    "version": "9.8.0",
-    "version_num": 908,
-    "title": "نسخه ۹.۸ · حفظ منتخب‌ها و انیمیشن اسکن پینگ",
+    "version": "9.9.0",
+    "version_num": 909,
+    "title": "نسخه ۹.۹ · منوی تاریک System Tray و حس کامل اپلیکیشن",
     "notes": [
-      "حذف نوار جستجو برای خلوت‌تر و مینیمال‌تر شدن بخش سرورها",
-      "رفع باگ دیده نشدن انیمیشن اسکن پینگ روی سرورها در ویندوز",
-      "رفع باگ پاک شدن سرورهای منتخب ★ پس از بروزرسانی اشتراک (شناسایی با اثر انگشت پایدار سرور)"
+      "تغییر منوی کلیک راست کنار ساعت (System Tray) به تم تاریک بومی ویندوز ۱۱ با نمایش وضعیت اتصال",
+      "حذف کامل منوی کلیک راست مرورگر (Back / Refresh / View source) برای حس یکپارچه اپلیکیشن",
+      "کلیک راست مستقیم روی هر سرور حالا منوی اختصاصی همان سرور (منتخب، جزئیات، حذف) را باز می‌کند"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.6.0/Velo.exe",
-    "sha256": "a7a85e6506750b889d977ce58bedac282fb9e7d12060da301787873aa4a02125",
-    "size_bytes": 6290432
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.6.1/Velo.exe",
+    "sha256": "5664c0ea94a275a41dd9cca8279779cadbf7263ef865439f2285a6b7c0fdaeac",
+    "size_bytes": 6292992
   }
 }
