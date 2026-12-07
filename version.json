@@ -1,16 +1,16 @@
 {
   "android": {
-    "version": "4.1.10",
-    "version_name": "4.1.10",
-    "version_code": 55,
-    "title": "Velo Android v4.1.10",
+    "version": "4.1.11",
+    "version_name": "4.1.11",
+    "version_code": 56,
+    "title": "Velo Android v4.1.11",
     "notes": [
-      "پینگ دومرحله‌ای همگانی (gstatic + cp.cloudflare) برای جلوگیری از قطع‌خوردن لحظه‌ای همه نوع سرورها",
-      "افزایش مهلت رزول DNS پیش‌فرض برای پوشش کامل سرورهای انتهای لیست",
-      "پشتیبانی کامل از لینک‌ها و سرورهای WireGuard (ایمپورت، اتصال و پینگ واقعی)"
+      "جداسازی کامل پروسس WireGuard از VLESS/XHTTP برای رفع قطع‌خوردن سرورهای TL",
+      "پاک شدن فوری پینگ‌های قبلی هنگام زدن دکمه پینگ و نمایش زنده دانه به دانه از بالا",
+      "افزایش ۲ تا ۳ برابری سرعت اسکن لیست (دسته‌های ۸تایی، ۶ ترد و تایم‌اوت سریع‌تر)"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.10/Velo-Android.apk",
-    "sha256": "33784b0c7f60adc3f93c433ae596506c14dbde1d0db8476325d0b89ecd620ae7",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.11/Velo-Android.apk",
+    "sha256": "1a4e4ab68a72341073d7a39f0e65677d9089754207b7c5d80b8bf6c98997e094",
     "size_bytes": 18154697
   },
   "windows": {
