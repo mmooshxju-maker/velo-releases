@@ -1,28 +1,30 @@
 {
   "android": {
-    "version_code": 42,
-    "version_name": "3.10.0",
-    "title": "نسخه ۳.۱۰ · تست پینگ واقعی هم‌تراز v2rayNG",
+    "version": "4.0.0",
+    "version_code": 43,
+    "title": "Velo Android v4.0.0",
     "notes": [
-      "جایگزینی کامل TCPing با تست تاخیر واقعی هسته Xray (عبور واقعی ترافیک از داخل سرور به gstatic.com/generate_204)",
-      "حذف کامل اختلاف پینگ بین صفحه اصلی و لیست سرورها و نمایش دقیق در هر دو حالت متصل و قطع",
-      "تشخیص واقعی سرورهای خراب یا مسدودشده به‌جای عددهای الکی ۳۰ میلی‌ثانیه"
+      "رفع کامل بریدگی و پرش انیمیشن انتخاب سرور و نوار موج‌دار",
+      "رفع دات اضافه دور دکمه اتصال و هماهنگ‌سازی ۶۰ فریم در نمایشگرهای ۹۰/۱۲۰ هرتز",
+      "پایدارسازی سرویس VPN، تانل و جلوگیری از اعلان‌های معلق",
+      "الزامی‌شدن بررسی امضای SHA-256 در بروزرسانی خودکار"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.10.0/Velo-Android.apk",
-    "sha256": "46281e5480a584166a4a62faa806b86422cdca431a21af69b32afdf3ec704df3",
-    "size_bytes": 19055817
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.0.0/Velo-Android.apk",
+    "sha256": "9e6e3b37f44fc0891f17686ed931ae612e1eecfb2d9c589397c8288084138c5e",
+    "size_bytes": 19059913
   },
   "windows": {
-    "version": "10.3.0",
-    "version_num": 1003,
-    "title": "نسخه ۱۰.۳ · تست پینگ واقعی هم‌تراز v2rayN",
+    "version": "11.0.0",
+    "version_num": 1100,
+    "title": "Velo Windows v11.0.0",
     "notes": [
-      "جایگزینی کامل TCPing با تست تاخیر واقعی هسته Xray (عبور واقعی ترافیک از داخل سرور به gstatic.com/generate_204)",
-      "حذف کامل اختلاف پینگ بین صفحه اصلی و لیست سرورها و نمایش دقیق در هر دو حالت متصل و قطع",
-      "تشخیص واقعی سرورهای خراب یا مسدودشده به‌جای عددهای الکی"
+      "رفع کامل بریدگی انیمیشن‌ها و هماهنگ‌سازی ۶۰ فریم واقعی",
+      "بهبود پایداری هسته Xray، تست پینگ ۲٠۴ واقعی و جلوگیری از تداخل پورت",
+      "تکمیل پرچم کشورها و اصلاح میانبرهای کیبورد فارسی",
+      "الزامی‌شدن بررسی امضای SHA-256 و رفع قفل‌شدن پنجره آپدیت در خطای شبکه"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.10.0/Velo.exe",
-    "sha256": "92563d3af8bc440d907e35359879a24b272a15acbb5ead6f6a88d52ae7fdc848",
-    "size_bytes": 6308352
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.0.0/Velo.exe",
+    "sha256": "15a689adbaf703227f31dd51b5a96a96a2f40d37a0fc7a0b9e06bedf4d1c2ac3",
+    "size_bytes": 6334464
   }
 }
