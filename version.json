@@ -1,30 +1,29 @@
 {
   "android": {
-    "version": "4.0.0",
-    "version_code": 43,
-    "title": "Velo Android v4.0.0",
+    "version": "4.0.1",
+    "version_code": 44,
+    "title": "Velo Android v4.0.1",
     "notes": [
-      "رفع کامل بریدگی و پرش انیمیشن انتخاب سرور و نوار موج‌دار",
-      "رفع دات اضافه دور دکمه اتصال و هماهنگ‌سازی ۶۰ فریم در نمایشگرهای ۹۰/۱۲۰ هرتز",
-      "پایدارسازی سرویس VPN، تانل و جلوگیری از اعلان‌های معلق",
-      "الزامی‌شدن بررسی امضای SHA-256 در بروزرسانی خودکار"
+      "افزایش سرعت تست پینگ دسته‌ای (تایم‌اوت ۲.۶ ثانیه و ۱۶ ترد هم‌زمان)",
+      "نمایش زنده و تدریجی عدد پینگ هر ۱۶ سرور در حین اسکن",
+      "جایگزینی افتادن روی تست تک‌به‌تک با تقسیم دودویی سریع برای سرورهای ناسازگار",
+      "رفع کامل گیر کردن حالت اسکن با محافظ try/finally"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.0.0/Velo-Android.apk",
-    "sha256": "9e6e3b37f44fc0891f17686ed931ae612e1eecfb2d9c589397c8288084138c5e",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.0.1/Velo-Android.apk",
+    "sha256": "d72dfd95504d3117d9ac67143cf921b275d3b8a5827a676ffa71df3fc05cbb4f",
     "size_bytes": 19059913
   },
   "windows": {
-    "version": "11.0.0",
-    "version_num": 1100,
-    "title": "Velo Windows v11.0.0",
+    "version": "11.0.1",
+    "version_num": 1101,
+    "title": "Velo Windows v11.0.1",
     "notes": [
-      "رفع کامل بریدگی انیمیشن‌ها و هماهنگ‌سازی ۶۰ فریم واقعی",
-      "بهبود پایداری هسته Xray، تست پینگ ۲٠۴ واقعی و جلوگیری از تداخل پورت",
-      "تکمیل پرچم کشورها و اصلاح میانبرهای کیبورد فارسی",
-      "الزامی‌شدن بررسی امضای SHA-256 و رفع قفل‌شدن پنجره آپدیت در خطای شبکه"
+      "افزایش سرعت تست پینگ دسته‌ای (تایم‌اوت ۲.۶ ثانیه و ۱۶ گوروتین هم‌زمان)",
+      "نمایش زنده و تدریجی عدد پینگ سرورها حین اسکن",
+      "جداسازی سریع سرورهای ناسازگار با تقسیم دودویی"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.0.0/Velo.exe",
-    "sha256": "15a689adbaf703227f31dd51b5a96a96a2f40d37a0fc7a0b9e06bedf4d1c2ac3",
-    "size_bytes": 6334464
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.0.1/Velo.exe",
+    "sha256": "70f62c8b421993682cbb3d9353e08b68c40581e9e4f405ae5216b03abed7a8d2",
+    "size_bytes": 6338048
   }
 }
