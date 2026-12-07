@@ -1,19 +1,29 @@
 {
   "android": {
-    "version": "4.1.4",
-    "version_name": "4.1.4",
-    "version_code": 49,
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.4/Velo-Android.apk",
-    "sha256": "47a8a1a95189d94671c042488a3f0c9e85073d81714873e0e9a5e88931fc08ae",
-    "size": 18150601,
-    "release_notes": "رفع پرش زاویه حلقه دور دکمه پاور هنگام اتصال + نرم و روان شدن حباب‌های بخش حجم (60fps هوشمند)."
+    "version": "4.1.5",
+    "version_name": "4.1.5",
+    "version_code": 50,
+    "title": "Velo Android v4.1.5",
+    "notes": [
+      "رفع مشکل دریافت نشدن آپدیت خودکار (پاکسازی کش CDN و افزودن آینه‌های کمکی)",
+      "رفع پرش زاویه حلقه دور دکمه پاور هنگام اتصال",
+      "نرم و سریع شدن حرکت حباب‌های بخش حجم (60fps هوشمند)"
+    ],
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.5/Velo-Android.apk",
+    "sha256": "08d8fc52a75c47c9d62fe64ffcb4aea0b77108f67e25bfa740487f324ffe49c3",
+    "size_bytes": 18150601
   },
   "windows": {
-    "version": "11.1.4",
-    "version_num": 1114,
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.4/Velo.exe",
-    "sha256": "847e57f4fc4a103299f516a7c80319b527897291097c0a4547bce799ca9d91cd",
-    "size": 6345216,
-    "release_notes": "Smooth power ring transition without angle jump + snappy 60fps quota bubbles."
+    "version": "11.1.5",
+    "version_num": 1115,
+    "title": "Velo Windows v11.1.5",
+    "notes": [
+      "رفع خطای بررسی بروزرسانی خودکار با بررسی هم‌زمان چند آینه (GitHub، jsDelivr و ghfast)",
+      "رفع پرش زاویه حلقه دور دکمه پاور هنگام اتصال",
+      "نرم و سریع شدن حرکت حباب‌های بخش حجم (60fps هوشمند)"
+    ],
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.5/Velo.exe",
+    "sha256": "554a4e61bc3a427a495946a5e25b4d89640ab46c4f0b576e98fb0ccce7db68f8",
+    "size_bytes": 6349824
   }
 }
