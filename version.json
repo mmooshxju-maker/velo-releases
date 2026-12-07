@@ -1,25 +1,19 @@
 {
   "android": {
-    "version": "4.1.3",
-    "version_name": "4.1.3",
-    "version_code": 48,
-    "title": "Velo Android v4.1.3",
-    "notes": [
-      "اصلاح نور نرم پس‌زمینه از لبه‌ی بالای صفحه به سمت پایین (دقیقاً شبیه ظاهر اصلی و بدون لگ)"
-    ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.3/Velo-Android.apk",
-    "sha256": "f51d329dbb0c9af9058d3f0650f71969ae04a48df1a0ff15d65b9f1be2ce4f19",
-    "size_bytes": 18150601
+    "version": "4.1.4",
+    "version_name": "4.1.4",
+    "version_code": 49,
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.4/Velo-Android.apk",
+    "sha256": "47a8a1a95189d94671c042488a3f0c9e85073d81714873e0e9a5e88931fc08ae",
+    "size": 18150601,
+    "release_notes": "رفع پرش زاویه حلقه دور دکمه پاور هنگام اتصال + نرم و روان شدن حباب‌های بخش حجم (60fps هوشمند)."
   },
   "windows": {
-    "version": "11.1.3",
-    "version_num": 1113,
-    "title": "Velo Windows v11.1.3",
-    "notes": [
-      "اصلاح نور نرم پس‌زمینه از لبه‌ی بالای صفحه به سمت پایین بدون مرز دایره‌ای"
-    ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.3/Velo.exe",
-    "sha256": "bbcc1e2bcb5ae9bdff639d813bca3e7144c3fc31b33cbedd0d324cea83692ba7",
-    "size_bytes": 6344704
+    "version": "11.1.4",
+    "version_num": 1114,
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.4/Velo.exe",
+    "sha256": "847e57f4fc4a103299f516a7c80319b527897291097c0a4547bce799ca9d91cd",
+    "size": 6345216,
+    "release_notes": "Smooth power ring transition without angle jump + snappy 60fps quota bubbles."
   }
 }
