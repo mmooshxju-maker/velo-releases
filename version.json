@@ -1,15 +1,15 @@
 {
   "android": {
-    "version": "4.1.7",
-    "version_name": "4.1.7",
-    "version_code": 52,
-    "title": "Velo Android v4.1.7",
+    "version": "4.1.8",
+    "version_name": "4.1.8",
+    "version_code": 53,
+    "title": "Velo Android v4.1.8",
     "notes": [
-      "استفاده از تونل پایدار HTTP CONNECT برای اندازه‌گیری پینگ واقعی تک‌رفت‌وبرگشت (1-RTT) مشابه v2rayTun",
-      "افزایش مهلت هندشیک اولیه به ۴ ثانیه برای سازگاری بهتر با سرورهای XHTTP"
+      "پشتیبانی کامل از pcs (pinnedPeerCertSha256) و vcn برای اتصال و پینگ سرورهای TLS+XHTTP مثل FST German",
+      "تغییر آدرس اصلی تست پینگ به www.gstatic.com/generate_204 مشابه v2rayTun"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.7/Velo-Android.apk",
-    "sha256": "63376690054679df15e0e6afbdecef7791ef19c2dbe781a58928aef6d0503505",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.8/Velo-Android.apk",
+    "sha256": "0d2c6312185ca29bf8deaf60626e83a95ca875d6bd5ca0056352ca63ea41e88c",
     "size_bytes": 18154697
   },
   "windows": {
