@@ -1,15 +1,16 @@
 {
   "android": {
-    "version": "4.1.9",
-    "version_name": "4.1.9",
-    "version_code": 54,
-    "title": "Velo Android v4.1.9",
+    "version": "4.1.10",
+    "version_name": "4.1.10",
+    "version_code": 55,
+    "title": "Velo Android v4.1.10",
     "notes": [
-      "رفع واقعی قطعی سرورهای FST German (Xhttp) دارای pcs روی هسته Xray 25.12.8",
-      "همسان‌سازی تایم‌اوت (۶ ثانیه)، پذیرش 204/200 و تلاش مجدد خودکار دقیقاً مطابق سورس v2rayNG"
+      "پینگ دومرحله‌ای همگانی (gstatic + cp.cloudflare) برای جلوگیری از قطع‌خوردن لحظه‌ای همه نوع سرورها",
+      "افزایش مهلت رزول DNS پیش‌فرض برای پوشش کامل سرورهای انتهای لیست",
+      "پشتیبانی کامل از لینک‌ها و سرورهای WireGuard (ایمپورت، اتصال و پینگ واقعی)"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.9/Velo-Android.apk",
-    "sha256": "5f36fd0a90e8d7fd4c9a19b3cf6573f5edd97bb377bccc3708fd3a7744b069dd",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.10/Velo-Android.apk",
+    "sha256": "33784b0c7f60adc3f93c433ae596506c14dbde1d0db8476325d0b89ecd620ae7",
     "size_bytes": 18154697
   },
   "windows": {
