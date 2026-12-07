@@ -1,16 +1,15 @@
 {
   "android": {
-    "version": "4.1.6",
-    "version_name": "4.1.6",
-    "version_code": 51,
-    "title": "Velo Android v4.1.6",
+    "version": "4.1.7",
+    "version_name": "4.1.7",
+    "version_code": 52,
+    "title": "Velo Android v4.1.7",
     "notes": [
-      "رزول فوری دامنه سرورها با DNS سیستمی گوشی (حذف تأخیر 1.1.1.1)",
-      "تست پینگ گرم روی سوکت Keep-Alive برای نمایش عدد واقعی تونل مشابه v2rayNG",
-      "هم‌زمانی کنترل‌شده ۴ تردی و حذف محدودیت ۱۶ ثانیه‌ای برای جلوگیری از قطع‌خوردن سرورهای سالم"
+      "استفاده از تونل پایدار HTTP CONNECT برای اندازه‌گیری پینگ واقعی تک‌رفت‌وبرگشت (1-RTT) مشابه v2rayTun",
+      "افزایش مهلت هندشیک اولیه به ۴ ثانیه برای سازگاری بهتر با سرورهای XHTTP"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.6/Velo-Android.apk",
-    "sha256": "83e36e56a98971980659cfc492310bf697b0cecb71bf663d7341d89c4e86d20a",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.7/Velo-Android.apk",
+    "sha256": "63376690054679df15e0e6afbdecef7791ef19c2dbe781a58928aef6d0503505",
     "size_bytes": 18154697
   },
   "windows": {
