@@ -12,16 +12,16 @@
     "size_bytes": 18154697
   },
   "windows": {
-    "version": "11.1.5",
-    "version_num": 1115,
-    "title": "Velo Windows v11.1.5",
+    "version": "11.1.6",
+    "version_num": 1116,
+    "title": "Velo Windows v11.1.6",
     "notes": [
-      "رفع خطای بررسی بروزرسانی خودکار با بررسی هم‌زمان چند آینه (GitHub، jsDelivr و ghfast)",
-      "رفع پرش زاویه حلقه دور دکمه پاور هنگام اتصال",
-      "نرم و سریع شدن حرکت حباب‌های بخش حجم (60fps هوشمند)"
+      "پینگ واقعی تک‌رفت‌وبرگشت (HTTP CONNECT) با تست دومرحله‌ای gstatic + cloudflare و DNS سیستم ویندوز",
+      "پشتیبانی کامل از pcs/vcn (سرورهای FST XHTTP+TLS) و لینک‌های WireGuard با جداسازی کامل پروسس‌ها",
+      "پاک شدن فوری پینگ‌های قبلی و نمایش زنده دانه به دانه از بالاترین سرور تا پایین"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.5/Velo.exe",
-    "sha256": "554a4e61bc3a427a495946a5e25b4d89640ab46c4f0b576e98fb0ccce7db68f8",
-    "size_bytes": 6349824
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v11.1.6/Velo.exe",
+    "sha256": "abb8fd918a55bb02640a408ac816976f6a7b694cee97cdf2bcdef0d530a7b7b5",
+    "size_bytes": 6428160
   }
 }
