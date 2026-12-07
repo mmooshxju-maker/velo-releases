@@ -1,32 +1,30 @@
 {
   "android": {
-    "version": "4.1.0",
-    "version_name": "4.1.0",
-    "version_code": 45,
-    "title": "Velo Android v4.1.0",
+    "version": "4.1.1",
+    "version_name": "4.1.1",
+    "version_code": 46,
+    "title": "Velo Android v4.1.1",
     "notes": [
-      "رفع قطعی کامل کانفیگ‌های VLESS+WS+TLS و VLESS+XHTTP+TLS (حذف allowInsecure منسوخ Xray 26 و اصلاح host/ALPN/fp)",
-      "رفع کامل لگ و داغ شدن گوشی‌ها (حذف blur سنگین GPU و رندر ۶۰ فریم نوارهای صفحه سرورها + poll سبک)",
-      "پینگ واقعی، سریع و زنده تک‌به‌تک مثل v2rayNG با افزودن DNS اختصاصی به تست پینگ و همگام‌سازی با صفحه اصلی",
-      "افزایش سرعت و پایداری تونل VPN (MTU 8500، بافر TCP 128KB، تایم‌اوت ۵ دقیقه‌ای و سوییچ بی‌وقفه Wi-Fi/4G)",
-      "رفع باگ نمایش عدد نسخه در پنجره آپدیت و بازگشت فونت فارسی Vazirmatn"
+      "استفاده از هسته پایدار Xray 25.12.8 با پشتیبانی کامل از allowInsecure و VLESS+TCP (دقیقاً مطابق v2rayNG)",
+      "اصلاح پینگ واقعی و دقیق (Warm RTT + کلادفلر در اولویت اول) بدون عددهای نجومی اتصال سرد",
+      "حذف دایره‌های تیز پس‌زمینه و جایگزینی با هاله نرم کم‌مصرف (بدون لگ GPU)",
+      "بازگشت نمایش نوار حجم اشتراک‌ها در تب سرورها"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.0/Velo-Android.apk",
-    "sha256": "cde77fb79be9ef8225e65347a3f451529d1882312da8df5f11b4f03a45f82331",
-    "size_bytes": 19064009
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.1/Velo-Android.apk",
+    "sha256": "ae083260f546d3927ba2388cebe1e8934efd6b3d1e1f1c30b12d0b9b248e24bf",
+    "size_bytes": 18150601
   },
   "windows": {
-    "version": "11.1.0",
-    "version_num": 1110,
-    "title": "Velo Windows v11.1.0",
+    "version": "11.1.1",
+    "version_num": 1111,
+    "title": "Velo Windows v11.1.1",
     "notes": [
-      "رفع قطعی کامل کانفیگ‌های VLESS+WS+TLS و VLESS+XHTTP+TLS در Xray 26",
-      "پینگ واقعی سریع با DNS داخلی، رفع مکث ۱.۵ ثانیه‌ای و همگام‌سازی با صفحه اصلی",
-      "رفع لگ رابط کاربری ویندوز و توقف پولینگ در حالت Minimize",
-      "بهبود پایداری پروکسی سیستم و آپدیتر خودکار (تایم‌اوت هدر ۱۵ ثانیه)"
+      "پشتیبانی کامل از allowInsecure و قفل هسته روی نسخه پایدار Xray 25.12.8",
+      "اصلاح پینگ واقعی و حذف دایره‌های تیز پس‌زمینه",
+      "بازگشت نمایش نوار حجم اشتراک‌ها در تب سرورها"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.0/Velo.exe",
-    "sha256": "18bafd83d4c456598743a56ebbb10e803138685de7ad60b40d4974ed46fbb702",
-    "size_bytes": 6344192
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.1/Velo.exe",
+    "sha256": "8dad35a10d9458487525b70245e7befb5d0acaa1f2f4597216f8d861864f0d99",
+    "size_bytes": 6344704
   }
 }
