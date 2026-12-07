@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "4.1.5",
-    "version_name": "4.1.5",
-    "version_code": 50,
-    "title": "Velo Android v4.1.5",
+    "version": "4.1.6",
+    "version_name": "4.1.6",
+    "version_code": 51,
+    "title": "Velo Android v4.1.6",
     "notes": [
-      "رفع مشکل دریافت نشدن آپدیت خودکار (پاکسازی کش CDN و افزودن آینه‌های کمکی)",
-      "رفع پرش زاویه حلقه دور دکمه پاور هنگام اتصال",
-      "نرم و سریع شدن حرکت حباب‌های بخش حجم (60fps هوشمند)"
+      "رزول فوری دامنه سرورها با DNS سیستمی گوشی (حذف تأخیر 1.1.1.1)",
+      "تست پینگ گرم روی سوکت Keep-Alive برای نمایش عدد واقعی تونل مشابه v2rayNG",
+      "هم‌زمانی کنترل‌شده ۴ تردی و حذف محدودیت ۱۶ ثانیه‌ای برای جلوگیری از قطع‌خوردن سرورهای سالم"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.5/Velo-Android.apk",
-    "sha256": "08d8fc52a75c47c9d62fe64ffcb4aea0b77108f67e25bfa740487f324ffe49c3",
-    "size_bytes": 18150601
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.6/Velo-Android.apk",
+    "sha256": "83e36e56a98971980659cfc492310bf697b0cecb71bf663d7341d89c4e86d20a",
+    "size_bytes": 18154697
   },
   "windows": {
     "version": "11.1.5",
