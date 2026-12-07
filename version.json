@@ -12,16 +12,14 @@
     "size_bytes": 18154697
   },
   "windows": {
-    "version": "11.1.7",
-    "version_num": 1117,
-    "title": "Velo Windows v11.1.7",
+    "version": "11.1.8",
+    "version_num": 1118,
+    "title": "Velo Windows v11.1.8",
     "notes": [
-      "رفع ریشه‌ای خطای «خطا در بررسی بروزرسانی» (تعریف توابع جاافتاده openModal و closeModal برای باز شدن پنجره آپدیت و سایر مودال‌ها)",
-      "پینگ واقعی تک‌رفت‌وبرگشت (HTTP CONNECT) با تست دومرحله‌ای و نمایش زنده از بالا به پایین",
-      "پشتیبانی کامل از pcs/vcn و لینک‌های WireGuard با جداسازی کامل پروسس‌ها"
+      "تشخیص خودکار نسخه هسته Xray (۲۵ و ۲۶+) روی ویندوز برای سازگاری کامل سرورهای FST (XHTTP+TLS) دارای pcs بدون خطای allowInsecure"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v11.1.7/Velo.exe",
-    "sha256": "e3fb01847fa0e0b7b5bbeba184e2d386f41c8345e9b1e0af1edb9734c9963dda",
-    "size_bytes": 6428160
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v11.1.8/Velo.exe",
+    "sha256": "2ea3629fe0ad2d7fee13358872763e33877dc4a62a77f33ba5ccaca8d8af0e3e",
+    "size_bytes": 6431232
   }
 }
