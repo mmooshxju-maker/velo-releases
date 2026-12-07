@@ -12,16 +12,16 @@
     "size_bytes": 18154697
   },
   "windows": {
-    "version": "11.1.6",
-    "version_num": 1116,
-    "title": "Velo Windows v11.1.6",
+    "version": "11.1.7",
+    "version_num": 1117,
+    "title": "Velo Windows v11.1.7",
     "notes": [
-      "پینگ واقعی تک‌رفت‌وبرگشت (HTTP CONNECT) با تست دومرحله‌ای gstatic + cloudflare و DNS سیستم ویندوز",
-      "پشتیبانی کامل از pcs/vcn (سرورهای FST XHTTP+TLS) و لینک‌های WireGuard با جداسازی کامل پروسس‌ها",
-      "پاک شدن فوری پینگ‌های قبلی و نمایش زنده دانه به دانه از بالاترین سرور تا پایین"
+      "رفع ریشه‌ای خطای «خطا در بررسی بروزرسانی» (تعریف توابع جاافتاده openModal و closeModal برای باز شدن پنجره آپدیت و سایر مودال‌ها)",
+      "پینگ واقعی تک‌رفت‌وبرگشت (HTTP CONNECT) با تست دومرحله‌ای و نمایش زنده از بالا به پایین",
+      "پشتیبانی کامل از pcs/vcn و لینک‌های WireGuard با جداسازی کامل پروسس‌ها"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v11.1.6/Velo.exe",
-    "sha256": "abb8fd918a55bb02640a408ac816976f6a7b694cee97cdf2bcdef0d530a7b7b5",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v11.1.7/Velo.exe",
+    "sha256": "e3fb01847fa0e0b7b5bbeba184e2d386f41c8345e9b1e0af1edb9734c9963dda",
     "size_bytes": 6428160
   }
 }
