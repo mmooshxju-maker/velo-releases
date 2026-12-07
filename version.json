@@ -1,27 +1,26 @@
 {
   "android": {
-    "version_code": 39,
-    "version_name": "3.7.0",
-    "title": "نسخه ۳.۷ · سرعت واقعی، پینگ دقیق و بدون لگ",
+    "version_code": 40,
+    "version_name": "3.8.0",
+    "title": "نسخه ۳.۸ · دانلود پرسرعت آپدیت بدون نیاز به VPN",
     "notes": [
-      "رفع کامل مشکل کندی و قطعی پس از ۲ دقیقه (تغییر DNS خارجی از TCP به UDP سریع مثل v2rayNG و تنظیم MTU استاندارد 1500)",
-      "اصلاح پینگ اشتباه و بالای سرورها (جدا کردن زمان DNS از تایمر تست پینگ + انتخاب کمترین تاخیر واقعی)",
-      "رفع کامل لگ و سنگینی برنامه با کش کردن تنظیمات در حافظه و بهینه‌سازی گرافیکی انیمیشن‌ها"
+      "افزودن آینه‌های پرسرعت دانلود آپدیت برای سرعت بالا در ایران حتی وقتی فیلترشکن خاموش است",
+      "حفظ کامل بررسی امنیتی SHA-256 روی تمام فایل‌های دانلودشده + افزایش بافر دانلود به ۶۴ کیلوبایت"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.7.0/Velo-Android.apk",
-    "sha256": "512e0acc865f28e8ecd73a6fb74bf509a99327513d6ddc3af45b4517dd1fb5b5",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.8.0/Velo-Android.apk",
+    "sha256": "9d199c3f3abcdcc745bad6497fee8acd2431229bea0d825ff8aad0eef36d7589",
     "size_bytes": 19055817
   },
   "windows": {
-    "version": "10.0.0",
-    "version_num": 1000,
-    "title": "نسخه ۱۰.۰ · سرعت واقعی و پینگ دقیق",
+    "version": "10.1.0",
+    "version_num": 1001,
+    "title": "نسخه ۱۰.۱ · دانلود پرسرعت آپدیت بدون نیاز به VPN",
     "notes": [
-      "رفع کامل مشکل کندی و قطعی پس از ۲ دقیقه (تغییر DNS خارجی از TCP به UDP سریع مثل v2rayN و حذف bufferbloat)",
-      "اصلاح پینگ اشتباه و بالای سرورها (جدا کردن زمان DNS از تایمر تست پینگ + انتخاب کمترین تاخیر واقعی)"
+      "افزودن آینه‌های پرسرعت دانلود آپدیت برای سرعت بالا در ایران حتی وقتی فیلترشکن خاموش است",
+      "حفظ کامل بررسی امنیتی SHA-256 روی تمام فایل‌های دانلودشده + افزایش بافر دانلود به ۶۴ کیلوبایت"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.7.0/Velo.exe",
-    "sha256": "66211661655c17c2b6396ccdd97f2bfd5649af7c1fb283e9abae0d5e019754b1",
-    "size_bytes": 6294528
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.8.0/Velo.exe",
+    "sha256": "dec764c2b98211c8608e4aa594a5e1bbd3c881538f323d92614f6bca1e82233e",
+    "size_bytes": 6295040
   }
 }
