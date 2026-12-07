@@ -1,29 +1,32 @@
 {
   "android": {
-    "version": "4.0.1",
-    "version_code": 44,
-    "title": "Velo Android v4.0.1",
+    "version": "4.1.0",
+    "version_name": "4.1.0",
+    "version_code": 45,
+    "title": "Velo Android v4.1.0",
     "notes": [
-      "افزایش سرعت تست پینگ دسته‌ای (تایم‌اوت ۲.۶ ثانیه و ۱۶ ترد هم‌زمان)",
-      "نمایش زنده و تدریجی عدد پینگ هر ۱۶ سرور در حین اسکن",
-      "جایگزینی افتادن روی تست تک‌به‌تک با تقسیم دودویی سریع برای سرورهای ناسازگار",
-      "رفع کامل گیر کردن حالت اسکن با محافظ try/finally"
+      "رفع قطعی کامل کانفیگ‌های VLESS+WS+TLS و VLESS+XHTTP+TLS (حذف allowInsecure منسوخ Xray 26 و اصلاح host/ALPN/fp)",
+      "رفع کامل لگ و داغ شدن گوشی‌ها (حذف blur سنگین GPU و رندر ۶۰ فریم نوارهای صفحه سرورها + poll سبک)",
+      "پینگ واقعی، سریع و زنده تک‌به‌تک مثل v2rayNG با افزودن DNS اختصاصی به تست پینگ و همگام‌سازی با صفحه اصلی",
+      "افزایش سرعت و پایداری تونل VPN (MTU 8500، بافر TCP 128KB، تایم‌اوت ۵ دقیقه‌ای و سوییچ بی‌وقفه Wi-Fi/4G)",
+      "رفع باگ نمایش عدد نسخه در پنجره آپدیت و بازگشت فونت فارسی Vazirmatn"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.0.1/Velo-Android.apk",
-    "sha256": "d72dfd95504d3117d9ac67143cf921b275d3b8a5827a676ffa71df3fc05cbb4f",
-    "size_bytes": 19059913
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.0/Velo-Android.apk",
+    "sha256": "cde77fb79be9ef8225e65347a3f451529d1882312da8df5f11b4f03a45f82331",
+    "size_bytes": 19064009
   },
   "windows": {
-    "version": "11.0.1",
-    "version_num": 1101,
-    "title": "Velo Windows v11.0.1",
+    "version": "11.1.0",
+    "version_num": 1110,
+    "title": "Velo Windows v11.1.0",
     "notes": [
-      "افزایش سرعت تست پینگ دسته‌ای (تایم‌اوت ۲.۶ ثانیه و ۱۶ گوروتین هم‌زمان)",
-      "نمایش زنده و تدریجی عدد پینگ سرورها حین اسکن",
-      "جداسازی سریع سرورهای ناسازگار با تقسیم دودویی"
+      "رفع قطعی کامل کانفیگ‌های VLESS+WS+TLS و VLESS+XHTTP+TLS در Xray 26",
+      "پینگ واقعی سریع با DNS داخلی، رفع مکث ۱.۵ ثانیه‌ای و همگام‌سازی با صفحه اصلی",
+      "رفع لگ رابط کاربری ویندوز و توقف پولینگ در حالت Minimize",
+      "بهبود پایداری پروکسی سیستم و آپدیتر خودکار (تایم‌اوت هدر ۱۵ ثانیه)"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.0.1/Velo.exe",
-    "sha256": "70f62c8b421993682cbb3d9353e08b68c40581e9e4f405ae5216b03abed7a8d2",
-    "size_bytes": 6338048
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.0/Velo.exe",
+    "sha256": "18bafd83d4c456598743a56ebbb10e803138685de7ad60b40d4974ed46fbb702",
+    "size_bytes": 6344192
   }
 }
