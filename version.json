@@ -1,30 +1,27 @@
 {
   "android": {
-    "version": "4.1.1",
-    "version_name": "4.1.1",
-    "version_code": 46,
-    "title": "Velo Android v4.1.1",
+    "version": "4.1.2",
+    "version_name": "4.1.2",
+    "version_code": 47,
+    "title": "Velo Android v4.1.2",
     "notes": [
-      "استفاده از هسته پایدار Xray 25.12.8 با پشتیبانی کامل از allowInsecure و VLESS+TCP (دقیقاً مطابق v2rayNG)",
-      "اصلاح پینگ واقعی و دقیق (Warm RTT + کلادفلر در اولویت اول) بدون عددهای نجومی اتصال سرد",
-      "حذف دایره‌های تیز پس‌زمینه و جایگزینی با هاله نرم کم‌مصرف (بدون لگ GPU)",
-      "بازگشت نمایش نوار حجم اشتراک‌ها در تب سرورها"
+      "قرارگیری دقیق هاله نور در مرکز و پشت دکمه اتصال",
+      "حذف کامل دایره اضافی پایین سمت راست صفحه"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.1/Velo-Android.apk",
-    "sha256": "ae083260f546d3927ba2388cebe1e8934efd6b3d1e1f1c30b12d0b9b248e24bf",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.2/Velo-Android.apk",
+    "sha256": "9ed475386c03bb35dd7b26dbcfe69799d710b01ca648f8038db7004fb42318f1",
     "size_bytes": 18150601
   },
   "windows": {
-    "version": "11.1.1",
-    "version_num": 1111,
-    "title": "Velo Windows v11.1.1",
+    "version": "11.1.2",
+    "version_num": 1112,
+    "title": "Velo Windows v11.1.2",
     "notes": [
-      "پشتیبانی کامل از allowInsecure و قفل هسته روی نسخه پایدار Xray 25.12.8",
-      "اصلاح پینگ واقعی و حذف دایره‌های تیز پس‌زمینه",
-      "بازگشت نمایش نوار حجم اشتراک‌ها در تب سرورها"
+      "قرارگیری دقیق هاله نور در مرکز و پشت دکمه اتصال",
+      "حذف کامل دایره اضافی پایین سمت راست صفحه"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.1/Velo.exe",
-    "sha256": "8dad35a10d9458487525b70245e7befb5d0acaa1f2f4597216f8d861864f0d99",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.2/Velo.exe",
+    "sha256": "fb5451d704b27e4ea8433c875ae9f32484ac437af72beb1e9f7c8bacbc694110",
     "size_bytes": 6344704
   }
 }
