@@ -12,14 +12,14 @@
     "size_bytes": 18154697
   },
   "windows": {
-    "version": "11.1.8",
-    "version_num": 1118,
-    "title": "Velo Windows v11.1.8",
+    "version": "11.1.9",
+    "version_num": 1119,
+    "title": "Velo Windows v11.1.9",
     "notes": [
-      "تشخیص خودکار نسخه هسته Xray (۲۵ و ۲۶+) روی ویندوز برای سازگاری کامل سرورهای FST (XHTTP+TLS) دارای pcs بدون خطای allowInsecure"
+      "تست عملکرد پنجره بروزرسانی خودکار ویندوز ✓"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v11.1.8/Velo.exe",
-    "sha256": "2ea3629fe0ad2d7fee13358872763e33877dc4a62a77f33ba5ccaca8d8af0e3e",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v11.1.9/Velo.exe",
+    "sha256": "1a9448545bf4a0245f202aa81d447db37e18cb9eb8db362423ba92d71eea8ec9",
     "size_bytes": 6431232
   }
 }
