@@ -1,26 +1,28 @@
 {
   "android": {
-    "version_code": 41,
-    "version_name": "3.9.0",
-    "title": "نسخه ۳.۹ · بازگشت انیمیشن‌های ۶۰ فریم بدون لگ",
+    "version_code": 42,
+    "version_name": "3.10.0",
+    "title": "نسخه ۳.۱۰ · تست پینگ واقعی هم‌تراز v2rayNG",
     "notes": [
-      "بازگرداندن تمام انیمیشن‌ها و موج‌ها به نرخ ۶۰ فریم کامل و کیفیت اصلی",
-      "حذف محاسبه مجدد ابعاد و رنگ‌ها در هر فریم برای اجرای نرم و بدون لگ روی گوشی‌های مختلف",
-      "بازگرداندن افکت شیشه‌ای کارت‌ها بدون افت فریم"
+      "جایگزینی کامل TCPing با تست تاخیر واقعی هسته Xray (عبور واقعی ترافیک از داخل سرور به gstatic.com/generate_204)",
+      "حذف کامل اختلاف پینگ بین صفحه اصلی و لیست سرورها و نمایش دقیق در هر دو حالت متصل و قطع",
+      "تشخیص واقعی سرورهای خراب یا مسدودشده به‌جای عددهای الکی ۳۰ میلی‌ثانیه"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.9.0/Velo-Android.apk",
-    "sha256": "810bec21ad132e4ba706f14d4358814a07f14f717a994063374a24b6b5838358",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.10.0/Velo-Android.apk",
+    "sha256": "46281e5480a584166a4a62faa806b86422cdca431a21af69b32afdf3ec704df3",
     "size_bytes": 19055817
   },
   "windows": {
-    "version": "10.2.0",
-    "version_num": 1002,
-    "title": "نسخه ۱۰.۲ · بهینه‌سازی انیمیشن‌های ۶۰ فریم",
+    "version": "10.3.0",
+    "version_num": 1003,
+    "title": "نسخه ۱۰.۳ · تست پینگ واقعی هم‌تراز v2rayN",
     "notes": [
-      "حذف محاسبه مجدد ابعاد بوم و استایل‌ها در هر فریم برای اجرای روان‌تر انیمیشن‌ها با مصرف کمتر CPU"
+      "جایگزینی کامل TCPing با تست تاخیر واقعی هسته Xray (عبور واقعی ترافیک از داخل سرور به gstatic.com/generate_204)",
+      "حذف کامل اختلاف پینگ بین صفحه اصلی و لیست سرورها و نمایش دقیق در هر دو حالت متصل و قطع",
+      "تشخیص واقعی سرورهای خراب یا مسدودشده به‌جای عددهای الکی"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.9.0/Velo.exe",
-    "sha256": "465551ed1bf84c5d22ccf5e12f92a6ab82c8abde341ca503aee842e73327c5a3",
-    "size_bytes": 6295040
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.10.0/Velo.exe",
+    "sha256": "92563d3af8bc440d907e35359879a24b272a15acbb5ead6f6a88d52ae7fdc848",
+    "size_bytes": 6308352
   }
 }
