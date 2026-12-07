@@ -1,26 +1,26 @@
 {
   "android": {
-    "version_code": 40,
-    "version_name": "3.8.0",
-    "title": "نسخه ۳.۸ · دانلود پرسرعت آپدیت بدون نیاز به VPN",
+    "version_code": 41,
+    "version_name": "3.9.0",
+    "title": "نسخه ۳.۹ · بازگشت انیمیشن‌های ۶۰ فریم بدون لگ",
     "notes": [
-      "افزودن آینه‌های پرسرعت دانلود آپدیت برای سرعت بالا در ایران حتی وقتی فیلترشکن خاموش است",
-      "حفظ کامل بررسی امنیتی SHA-256 روی تمام فایل‌های دانلودشده + افزایش بافر دانلود به ۶۴ کیلوبایت"
+      "بازگرداندن تمام انیمیشن‌ها و موج‌ها به نرخ ۶۰ فریم کامل و کیفیت اصلی",
+      "حذف محاسبه مجدد ابعاد و رنگ‌ها در هر فریم برای اجرای نرم و بدون لگ روی گوشی‌های مختلف",
+      "بازگرداندن افکت شیشه‌ای کارت‌ها بدون افت فریم"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.8.0/Velo-Android.apk",
-    "sha256": "9d199c3f3abcdcc745bad6497fee8acd2431229bea0d825ff8aad0eef36d7589",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.9.0/Velo-Android.apk",
+    "sha256": "810bec21ad132e4ba706f14d4358814a07f14f717a994063374a24b6b5838358",
     "size_bytes": 19055817
   },
   "windows": {
-    "version": "10.1.0",
-    "version_num": 1001,
-    "title": "نسخه ۱۰.۱ · دانلود پرسرعت آپدیت بدون نیاز به VPN",
+    "version": "10.2.0",
+    "version_num": 1002,
+    "title": "نسخه ۱۰.۲ · بهینه‌سازی انیمیشن‌های ۶۰ فریم",
     "notes": [
-      "افزودن آینه‌های پرسرعت دانلود آپدیت برای سرعت بالا در ایران حتی وقتی فیلترشکن خاموش است",
-      "حفظ کامل بررسی امنیتی SHA-256 روی تمام فایل‌های دانلودشده + افزایش بافر دانلود به ۶۴ کیلوبایت"
+      "حذف محاسبه مجدد ابعاد بوم و استایل‌ها در هر فریم برای اجرای روان‌تر انیمیشن‌ها با مصرف کمتر CPU"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.8.0/Velo.exe",
-    "sha256": "dec764c2b98211c8608e4aa594a5e1bbd3c881538f323d92614f6bca1e82233e",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v3.9.0/Velo.exe",
+    "sha256": "465551ed1bf84c5d22ccf5e12f92a6ab82c8abde341ca503aee842e73327c5a3",
     "size_bytes": 6295040
   }
 }
