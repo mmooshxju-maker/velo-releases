@@ -13,16 +13,15 @@
     "size_bytes": 18158793
   },
   "windows": {
-    "version": "11.1.11",
-    "version_num": 1121,
-    "title": "Velo Windows v11.1.11",
+    "version": "11.1.12",
+    "version_num": 1122,
+    "title": "Velo Windows v11.1.12",
     "notes": [
-      "پارس دقیق هدر حجم اشتراک با پشتیبانی از اعداد اعشاری و نماد علمی (جلوگیری از نمایش اشتباه صفر یا نامحدود روی برخی پنل‌ها)",
-      "حفظ حجم معتبر ذخیره‌شده در صورت دریافت هدر ناقص از سرور اشتراک",
-      "اصلاح برچسب اشتراک‌های نامحدود در بخش سرورها"
+      "فعال‌سازی انیمیشن روان ۶۰ تا ۱۲۰ فریم موج مایع نوار حجم اشتراک در بخش سرورها (رفع مشکل فریز بودن موج)",
+      "بهبود جلوه موج و درخشش ملایم متحرک روی نوار حجم اشتراک‌های پر یا نامحدود"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v11.1.11/Velo.exe",
-    "sha256": "6d1443c699ac86f263f208069dd3431ccc4930a9ecb24572ed28553bdee4257b",
-    "size_bytes": 8728576
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v11.1.12/Velo.exe",
+    "sha256": "7372797c2e33cf0a6dc2ad3cfe2f9fb5e63290925caee992969f0b5aeb470850",
+    "size_bytes": 8730112
   }
 }
