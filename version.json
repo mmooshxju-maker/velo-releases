@@ -1,25 +1,29 @@
 {
   "android": {
-    "version": "4.1.12",
-    "version_name": "4.1.12",
-    "version_code": 57,
-    "title": "Velo Android v4.1.12",
+    "version": "4.1.13",
+    "version_name": "4.1.13",
+    "version_code": 58,
+    "title": "Velo Android v4.1.13",
     "notes": [
-      "اجرا و نمایش پینگ سرورها دقیقاً از بالاترین کانفیگ صفحه (منتخب‌ها و ساب اول) تا پایین‌ترین سرور"
+      "بهینه‌سازی اساسی روان بودن رابط کاربری و انیمیشن‌ها با نرخ فریم کامل ۶۰ تا ۱۲۰ هرتز (حذف افت فریم و کاهش مصرف پردازنده)",
+      "رفع کامل باگ‌های مسیریابی هوشمند و DNS (جلوگیری از مسمومیت DNS روی 1.1.1.1/8.8.8.8، افزودن skipFallback و انتقال DNS خارجی به TCP)",
+      "رفع بیش از ۳۰ باگ حیاتی در پایداری سرویس VPN، کاشی سریع (Quick Tile)، سوییچ Wi-Fi/4G، اشتراک‌ها، پارس کانفیگ‌ها و آپدیت خودکار"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.12/Velo-Android.apk",
-    "sha256": "f67eefa50dfd31c82041418008b6508427c7c6b6858476badeee89418c72ce64",
-    "size_bytes": 18154697
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.13/Velo-Android.apk",
+    "sha256": "35b47768bb2164ccbc5859d3a976acb67f47ceeffdb33c79be0c51085bfb631d",
+    "size_bytes": 18158793
   },
   "windows": {
-    "version": "11.1.9",
-    "version_num": 1119,
-    "title": "Velo Windows v11.1.9",
+    "version": "11.1.10",
+    "version_num": 1120,
+    "title": "Velo Windows v11.1.10",
     "notes": [
-      "تست عملکرد پنجره بروزرسانی خودکار ویندوز ✓"
+      "رفع کامل باگ‌های مسیریابی هوشمند (فعال‌سازی geoip:ir در همه شرایط، یکپارچه‌سازی لیست دامنه‌های ایرانی و DNS، و رفع نشت 10.10.34.x در پروکسی سیستم)",
+      "رفع بیش از ۲۴ باگ حیاتی در پارس کانفیگ‌ها (VLESS/VMess/Trojan/SS-2022/WireGuard)، سازگاری Xray 25/26، آپدیتر خودکار، سینی سیستم و پاک‌سازی پروکسی",
+      "بهبود سرعت رابط کاربری، رفع خطاهای پینگ دسته‌ای و حفظ صحیح سرورهای منتخب پس از بروزرسانی اشتراک"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v11.1.9/Velo.exe",
-    "sha256": "1a9448545bf4a0245f202aa81d447db37e18cb9eb8db362423ba92d71eea8ec9",
-    "size_bytes": 6431232
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v11.1.10/Velo.exe",
+    "sha256": "8020deeaac157bfcf32c58906cb18c2774d53e466f9c38e44b555f77d659817f",
+    "size_bytes": 8728064
   }
 }
