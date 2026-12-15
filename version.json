@@ -1,27 +1,29 @@
 {
   "android": {
-    "version": "4.1.15",
-    "version_name": "4.1.15",
-    "version_code": 60,
-    "title": "Velo Android v4.1.15",
+    "version": "4.1.16",
+    "version_name": "4.1.16",
+    "version_code": 61,
+    "title": "Velo Android v4.1.16",
     "notes": [
-      "فعال‌سازی انیمیشن روان ۶۰ تا ۱۲۰ فریم موج مایع نوار حجم اشتراک در بخش سرورها (رفع مشکل فریز بودن موج)",
-      "بهبود جلوه موج و درخشش ملایم روی نوار حجم اشتراک‌های پر یا نامحدود بدون افت عملکرد"
+      "رفع مشکل «قطع» زدن اشتباه سرورهای سالم در تست پینگ دسته‌ای (تنظیم handshake 8s، افزایش مهلت پروب، انتظار برای آماده شدن همه پورت‌ها، افزودن localhost و جلوگیری از ثبت IP مسموم 10.10.34.x)",
+      "امکان تعویض فوری سرور حین انجام تست پینگ دسته‌ای بدون پاک شدن پینگ‌های زنده و حفظ انتخاب دستی در «سریع‌ترین سرور»",
+      "بهبود دریافت اشتراک (Connection: close، حذف پروکسی قدیمی با Proxy.NO_PROXY، اولویت v2rayNG و نمایش پیام راهنما در تایم‌اوت)"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.15/Velo-Android.apk",
-    "sha256": "c5c339075099b95e4f033eb6c754c064b062124aa7f3a7c12addc6bed6d153d6",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.16/Velo-Android.apk",
+    "sha256": "890d5c2ed9df2ad03b47f69db61c2a0a7248c01a76a986d76ab6ac49ebf72e00",
     "size_bytes": 18158793
   },
   "windows": {
-    "version": "11.1.12",
-    "version_num": 1122,
-    "title": "Velo Windows v11.1.12",
+    "version": "11.1.13",
+    "version_num": 1123,
+    "title": "Velo Windows v11.1.13",
     "notes": [
-      "فعال‌سازی انیمیشن روان ۶۰ تا ۱۲۰ فریم موج مایع نوار حجم اشتراک در بخش سرورها (رفع مشکل فریز بودن موج)",
-      "بهبود جلوه موج و درخشش ملایم متحرک روی نوار حجم اشتراک‌های پر یا نامحدود"
+      "رفع مشکل «قطع» زدن اشتباه سرورهای سالم در تست پینگ دسته‌ای (هماهنگ‌سازی handshake 8s، افزایش مهلت پروب، انتظار برای آماده شدن همه پورت‌ها و فیلتر IP مسموم 10.10.34.x)",
+      "امکان انتخاب فوری سرور حین تست پینگ دسته‌ای بدون تداخل کلیک و حفظ انتخاب دستی کاربر در «سریع‌ترین سرور»",
+      "بهبود دریافت اشتراک (غیرفعال‌سازی Keep-Alive، افزودن v2rayNG و تبدیل خطای تایم‌اوت به پیام فارسی راهنما)"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v11.1.12/Velo.exe",
-    "sha256": "7372797c2e33cf0a6dc2ad3cfe2f9fb5e63290925caee992969f0b5aeb470850",
-    "size_bytes": 8730112
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v11.1.13/Velo.exe",
+    "sha256": "a3e20f57cad0806612880c511d72b423275152a276cc654a6e240f8ccde6902a",
+    "size_bytes": 8738304
   }
 }
