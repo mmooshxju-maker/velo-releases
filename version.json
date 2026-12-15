@@ -1,16 +1,15 @@
 {
   "android": {
-    "version": "4.1.14",
-    "version_name": "4.1.14",
-    "version_code": 59,
-    "title": "Velo Android v4.1.14",
+    "version": "4.1.15",
+    "version_name": "4.1.15",
+    "version_code": 60,
+    "title": "Velo Android v4.1.15",
     "notes": [
-      "رفع مشکل غیب شدن آیکون وای‌فای پس از اتصال VPN در اندروید (اصلاح مدیریت شبکه زیربنایی با NET_CAPABILITY_NOT_VPN)",
-      "پارس دقیق‌تر هدر حجم اشتراک (پشتیبانی از اعداد صحیح ۶۴ بیتی، اعشاری و علمی و محافظت در برابر هدرهای ناقص)",
-      "اصلاح برچسب اشتراک‌های نامحدود در بخش سرورها"
+      "فعال‌سازی انیمیشن روان ۶۰ تا ۱۲۰ فریم موج مایع نوار حجم اشتراک در بخش سرورها (رفع مشکل فریز بودن موج)",
+      "بهبود جلوه موج و درخشش ملایم روی نوار حجم اشتراک‌های پر یا نامحدود بدون افت عملکرد"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.14/Velo-Android.apk",
-    "sha256": "fe1be7f502cc20ec60aea99e5d91602b14ac75d9bc6d5160ab5939e4d7660dd4",
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.15/Velo-Android.apk",
+    "sha256": "c5c339075099b95e4f033eb6c754c064b062124aa7f3a7c12addc6bed6d153d6",
     "size_bytes": 18158793
   },
   "windows": {
