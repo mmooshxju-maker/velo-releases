@@ -1,29 +1,29 @@
 {
   "android": {
-    "version": "4.1.16",
-    "version_name": "4.1.16",
-    "version_code": 61,
-    "title": "Velo Android v4.1.16",
+    "version": "4.1.17",
+    "version_name": "4.1.17",
+    "version_code": 62,
+    "title": "Velo Android v4.1.17",
     "notes": [
-      "رفع مشکل «قطع» زدن اشتباه سرورهای سالم در تست پینگ دسته‌ای (تنظیم handshake 8s، افزایش مهلت پروب، انتظار برای آماده شدن همه پورت‌ها، افزودن localhost و جلوگیری از ثبت IP مسموم 10.10.34.x)",
-      "امکان تعویض فوری سرور حین انجام تست پینگ دسته‌ای بدون پاک شدن پینگ‌های زنده و حفظ انتخاب دستی در «سریع‌ترین سرور»",
-      "بهبود دریافت اشتراک (Connection: close، حذف پروکسی قدیمی با Proxy.NO_PROXY، اولویت v2rayNG و نمایش پیام راهنما در تایم‌اوت)"
+      "رفع کامل فریز تماس صوتی و تصویری «بله» و خطای VPN همراه بانک‌های ایرانی با مستثنی‌سازی مستقیم در سطح کرنل اندروید در حالت هوشمند",
+      "رفع گیر کردن سایت‌ها و کندی گاه‌به‌گاه اپ‌های داخلی (خاموش کردن پیش‌فرض IPv6 مجازی، اصلاح TUN MTU به 1500، مسدودسازی تداخل Automatic Private DNS پورت 853 و اصلاح ترتیب DNS داخلی)",
+      "بازیابی خودکار و بدون پرش هسته Xray هنگام تغییر شبکه Wi-Fi ↔ 4G، افزودن health_check برای gRPC و آپدیت خودکار فایل‌های geo در نسخه‌های جدید"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.16/Velo-Android.apk",
-    "sha256": "890d5c2ed9df2ad03b47f69db61c2a0a7248c01a76a986d76ab6ac49ebf72e00",
-    "size_bytes": 18158793
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v4.1.17/Velo-Android.apk",
+    "sha256": "69326b84fb1e925f02dfcf90f80e4f77cb9a74552a5fa8b286c2744c0fb9c9bc",
+    "size_bytes": 18162889
   },
   "windows": {
-    "version": "11.1.13",
-    "version_num": 1123,
-    "title": "Velo Windows v11.1.13",
+    "version": "11.1.14",
+    "version_num": 1124,
+    "title": "Velo Windows v11.1.14",
     "notes": [
-      "رفع مشکل «قطع» زدن اشتباه سرورهای سالم در تست پینگ دسته‌ای (هماهنگ‌سازی handshake 8s، افزایش مهلت پروب، انتظار برای آماده شدن همه پورت‌ها و فیلتر IP مسموم 10.10.34.x)",
-      "امکان انتخاب فوری سرور حین تست پینگ دسته‌ای بدون تداخل کلیک و حفظ انتخاب دستی کاربر در «سریع‌ترین سرور»",
-      "بهبود دریافت اشتراک (غیرفعال‌سازی Keep-Alive، افزودن v2rayNG و تبدیل خطای تایم‌اوت به پیام فارسی راهنما)"
+      "رفع کامل مشکل قطع بودن اینترنت لپ‌تاپ پس از روشن شدن ویندوز وقتی Velo خاموش است (خاموش کردن فوری و بدون قفل پروکسی هنگام Shutdown + محافظ خودکار بوت --clean-proxy + پشتیبانی از همه فرمت‌های پروکسی)",
+      "بازیابی خودکار اتصال پس از بیدار شدن لپ‌تاپ از حالت Sleep / بستن درِ لپ‌تاپ",
+      "رفع نشت سوکت‌های Preconnect مرورگر در TrafficMeter، افزودن health_check و authority برای gRPC و بروزرسانی خودکار حجم اشتراک پس از اتصال"
     ],
-    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v11.1.13/Velo.exe",
-    "sha256": "a3e20f57cad0806612880c511d72b423275152a276cc654a6e240f8ccde6902a",
-    "size_bytes": 8738304
+    "download_url": "https://github.com/mmooshxju-maker/velo-releases/releases/download/v11.1.14/Velo.exe",
+    "sha256": "a3edfbb41526d157d91519503d4810cc359d120cfc04d3a83064f57a1c104576",
+    "size_bytes": 8749568
   }
 }
